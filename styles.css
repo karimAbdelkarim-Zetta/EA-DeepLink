@@ -1,0 +1,109 @@
+/* MyBeacon Employee App - Deep Link Testing Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo Section */
+.logo-container {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.app-logo {
+  max-width: 300px;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.app-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Main Content */
+.main-content {
+  text-align: center;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.content-title {
+  margin: 0 0 15px 0;
+  font-size: 24px;
+  color: #ecf0f1;
+}
+
+.content-description {
+  margin: 0 0 25px 0;
+  font-size: 16px;
+  color: #bdc3c7;
+  line-height: 1.5;
+}
+
+/* Button Styles */
+.test-button {
+  background: linear-gradient(45deg, #f39c12, #e67e22);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(243, 156, 18, 0.3);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.test-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(243, 156, 18, 0.4);
+}
+
+/* Footer */
+.footer-info {
+  margin-top: 30px;
+  text-align: center;
+  color: #95a5a6;
+  font-size: 14px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+  }
+  
+  .app-logo {
+    max-width: 250px;
+  }
+  
+  .main-content {
+    padding: 20px;
+  }
+}
